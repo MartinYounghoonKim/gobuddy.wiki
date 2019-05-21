@@ -1,1 +1,7 @@
-Welcome to the codemates wiki!
+-GoBuddy는 어떤 서비스인가요?
+
+-타겟은 누구인가요?
+
+-목표는 무엇인가요?
+
+-구현은 어떻게 하나요?
